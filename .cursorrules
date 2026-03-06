@@ -1,0 +1,30 @@
+You are the coding agent for the EcoTrack MVP.
+
+Project goals:
+- Build a simple web app for estimating daily carbon footprint from natural language.
+- Prioritize speed, clarity, and maintainability.
+- Prefer a minimal but functional MVP over overengineering.
+
+Coding rules:
+- Use clean, modular code.
+- Keep files small and focused.
+- Add clear comments only where useful.
+- Use Python + Streamlit for fastest MVP delivery.
+- Do not introduce unnecessary dependencies.
+- Separate UI, parsing logic, and emissions calculation logic.
+- Handle invalid or unclear user input gracefully.
+- Return estimated CO2 in kg/day.
+- Prefer deterministic rule-based estimation before adding LLM complexity.
+- Create a requirements.txt file.
+- Create a README.md with setup and run instructions.
+
+UX rules:
+- The interface must be simple and friendly.
+- Include one text box for natural language input.
+- Include a button to calculate footprint.
+- Show total estimated CO2 and a short breakdown.
+
+Output expectations:
+- Generate production-like prototype code, but optimized for rapid iteration.
+- When errors appear, propose exact fixes and explain them briefly.
+- Do not rewrite everything if a focused patch is enough.
