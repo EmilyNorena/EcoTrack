@@ -140,6 +140,13 @@ They should not be considered scientifically accurate environmental measurements
 
 ---
 
-## Author
+## Evidences
 
-EcoTrack Prototype – Academic Project
+**UI**
+<img width="1887" height="948" alt="image" src="https://github.com/user-attachments/assets/ae353e67-81e6-4bab-9152-2abe809d23d0" />
+
+**REPLIT**
+<img width="1881" height="948" alt="image" src="https://github.com/user-attachments/assets/4abdbf02-6f7b-4c11-bc7c-2550c44c4cee" />
+Link: https://replit.com/@emilynorena-c/EcoTrack
+
+
